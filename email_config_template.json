@@ -1,0 +1,5 @@
+{
+  "sender_email": "<example@email.com>",
+  "recipients": ["<example@email.com>", "<example@email.com>"],
+  "subject_prefix": "[Stock Report]"
+}
