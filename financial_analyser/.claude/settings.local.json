@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(echo $FMP_API_KEY)"
+    ]
+  }
+}

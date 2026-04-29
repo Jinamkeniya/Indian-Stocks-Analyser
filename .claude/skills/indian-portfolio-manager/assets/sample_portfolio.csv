@@ -1,0 +1,11 @@
+symbol,quantity,avg_cost,buy_date,sector,account_type
+RELIANCE,50,2350.00,2023-04-10,Energy,demat
+TCS,30,3100.00,2022-09-05,IT,demat
+HDFCBANK,60,1450.00,2023-07-12,Banking,demat
+INFY,40,1380.00,2024-01-20,IT,demat
+ITC,200,420.00,2022-03-18,FMCG,demat
+LT,25,3050.00,2024-05-22,Infra,demat
+SUNPHARMA,45,1100.00,2024-02-08,Pharma,demat
+ASIANPAINT,20,2900.00,2023-11-14,Paints,demat
+TITAN,15,3250.00,2024-06-03,Consumer Durables,demat
+BAJFINANCE,18,7200.00,2024-09-10,Financials,demat

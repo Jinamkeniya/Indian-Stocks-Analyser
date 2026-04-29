@@ -1,0 +1,24 @@
+# Email configuration (contains personal email addresses)
+email_config.json
+
+# Reports (generated output, not source code)
+reports/
+portfolios/
+Indian-Stock-Market-Analyser/
+claude-trading-skills/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Environment
+.env
+.venv/
+venv/
+
+# Zerodha Kite Connect daily access token cache
+.kite/
+
+.DS_Store
